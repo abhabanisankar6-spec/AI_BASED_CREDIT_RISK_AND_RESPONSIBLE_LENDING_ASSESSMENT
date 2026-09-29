@@ -1,0 +1,796 @@
+{
+  "dataset_name": "German Credit Dataset (UCI Machine Learning Repository)",
+  "cleaning_audit": {
+    "initial_record_count": 915,
+    "total_null_values": 0,
+    "null_rows_removed": 0,
+    "duplicate_records_found": 0,
+    "duplicate_rows_removed": 0,
+    "outliers_identified": 248,
+    "outlier_rows_deleted": 37,
+    "final_record_count": 878,
+    "data_retention_rate": 95.96,
+    "data_quality_score": 99.4
+  },
+  "target_distribution": {
+    "good_count": 636,
+    "bad_count": 242,
+    "default_rate_pct": 27.56,
+    "total": 878
+  },
+  "raw_boxplot_statistics": {
+    "duration": {
+      "feature": "duration",
+      "min": 4.0,
+      "q1": 12.0,
+      "median": 18.0,
+      "q3": 24.0,
+      "max": 48.0,
+      "iqr": 12.0,
+      "mean": 19.28,
+      "std": 10.32,
+      "lower_bound": -6.0,
+      "upper_bound": 42.0,
+      "lower_whisker": 4.0,
+      "upper_whisker": 42.0,
+      "outlier_count": 37,
+      "outlier_percentage": 4.04,
+      "sample_outliers": [
+        48.0,
+        48.0,
+        45.0,
+        48.0,
+        48.0,
+        48.0,
+        48.0,
+        48.0,
+        45.0,
+        48.0,
+        48.0,
+        48.0,
+        48.0,
+        48.0,
+        48.0
+      ],
+      "extreme_outlier_count": 0
+    },
+    "credit_amount": {
+      "feature": "credit_amount",
+      "min": 250.0,
+      "q1": 1320.0,
+      "median": 2134.0,
+      "q3": 3522.5,
+      "max": 7882.0,
+      "iqr": 2202.5,
+      "mean": 2638.04,
+      "std": 1755.72,
+      "lower_bound": -1983.75,
+      "upper_bound": 6826.25,
+      "lower_whisker": 250.0,
+      "upper_whisker": 6761.0,
+      "outlier_count": 37,
+      "outlier_percentage": 4.04,
+      "sample_outliers": [
+        7882.0,
+        6948.0,
+        7228.0,
+        7057.0,
+        7721.0,
+        7855.0,
+        7174.0,
+        6887.0,
+        7758.0,
+        6967.0,
+        7308.0,
+        7485.0,
+        7865.0,
+        7582.0,
+        7629.0
+      ],
+      "extreme_outlier_count": 0
+    },
+    "installment_commitment": {
+      "feature": "installment_commitment",
+      "min": 1.0,
+      "q1": 2.0,
+      "median": 3.0,
+      "q3": 4.0,
+      "max": 4.0,
+      "iqr": 2.0,
+      "mean": 3.03,
+      "std": 1.1,
+      "lower_bound": -1.0,
+      "upper_bound": 7.0,
+      "lower_whisker": 1.0,
+      "upper_whisker": 4.0,
+      "outlier_count": 0,
+      "outlier_percentage": 0.0,
+      "sample_outliers": [],
+      "extreme_outlier_count": 0
+    },
+    "residence_since": {
+      "feature": "residence_since",
+      "min": 1.0,
+      "q1": 2.0,
+      "median": 3.0,
+      "q3": 4.0,
+      "max": 4.0,
+      "iqr": 2.0,
+      "mean": 2.85,
+      "std": 1.1,
+      "lower_bound": -1.0,
+      "upper_bound": 7.0,
+      "lower_whisker": 1.0,
+      "upper_whisker": 4.0,
+      "outlier_count": 0,
+      "outlier_percentage": 0.0,
+      "sample_outliers": [],
+      "extreme_outlier_count": 0
+    },
+    "age": {
+      "feature": "age",
+      "min": 19.0,
+      "q1": 27.0,
+      "median": 33.0,
+      "q3": 41.0,
+      "max": 70.0,
+      "iqr": 14.0,
+      "mean": 35.31,
+      "std": 11.01,
+      "lower_bound": 6.0,
+      "upper_bound": 62.0,
+      "lower_whisker": 19.0,
+      "upper_whisker": 62.0,
+      "outlier_count": 27,
+      "outlier_percentage": 2.95,
+      "sample_outliers": [
+        67.0,
+        66.0,
+        63.0,
+        66.0,
+        70.0,
+        65.0,
+        68.0,
+        66.0,
+        64.0,
+        63.0,
+        65.0,
+        63.0,
+        67.0,
+        65.0,
+        64.0
+      ],
+      "extreme_outlier_count": 0
+    },
+    "existing_credits": {
+      "feature": "existing_credits",
+      "min": 1.0,
+      "q1": 1.0,
+      "median": 1.0,
+      "q3": 2.0,
+      "max": 4.0,
+      "iqr": 1.0,
+      "mean": 1.4,
+      "std": 0.57,
+      "lower_bound": -0.5,
+      "upper_bound": 3.5,
+      "lower_whisker": 1.0,
+      "upper_whisker": 3.0,
+      "outlier_count": 5,
+      "outlier_percentage": 0.55,
+      "sample_outliers": [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "extreme_outlier_count": 0
+    },
+    "num_dependents": {
+      "feature": "num_dependents",
+      "min": 1.0,
+      "q1": 1.0,
+      "median": 1.0,
+      "q3": 1.0,
+      "max": 2.0,
+      "iqr": 0.0,
+      "mean": 1.16,
+      "std": 0.36,
+      "lower_bound": 1.0,
+      "upper_bound": 1.0,
+      "lower_whisker": 1.0,
+      "upper_whisker": 1.0,
+      "outlier_count": 142,
+      "outlier_percentage": 15.52,
+      "sample_outliers": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "extreme_outlier_count": 142
+    }
+  },
+  "cleaned_boxplot_statistics": {
+    "duration": {
+      "feature": "duration",
+      "min": 4.0,
+      "q1": 12.0,
+      "median": 18.0,
+      "q3": 24.0,
+      "max": 48.0,
+      "iqr": 12.0,
+      "mean": 18.77,
+      "std": 9.91,
+      "lower_bound": -6.0,
+      "upper_bound": 42.0,
+      "lower_whisker": 4.0,
+      "upper_whisker": 42.0,
+      "outlier_count": 29,
+      "outlier_percentage": 3.3
+    },
+    "credit_amount": {
+      "feature": "credit_amount",
+      "min": 250.0,
+      "q1": 1295.5,
+      "median": 2045.0,
+      "q3": 3339.25,
+      "max": 6761.0,
+      "iqr": 2043.75,
+      "mean": 2438.01,
+      "std": 1489.14,
+      "lower_bound": -1770.12,
+      "upper_bound": 6404.88,
+      "lower_whisker": 250.0,
+      "upper_whisker": 6403.0,
+      "outlier_count": 14,
+      "outlier_percentage": 1.59
+    },
+    "installment_commitment": {
+      "feature": "installment_commitment",
+      "min": 1.0,
+      "q1": 2.0,
+      "median": 4.0,
+      "q3": 4.0,
+      "max": 4.0,
+      "iqr": 2.0,
+      "mean": 3.06,
+      "std": 1.1,
+      "lower_bound": -1.0,
+      "upper_bound": 7.0,
+      "lower_whisker": 1.0,
+      "upper_whisker": 4.0,
+      "outlier_count": 0,
+      "outlier_percentage": 0.0
+    },
+    "residence_since": {
+      "feature": "residence_since",
+      "min": 1.0,
+      "q1": 2.0,
+      "median": 3.0,
+      "q3": 4.0,
+      "max": 4.0,
+      "iqr": 2.0,
+      "mean": 2.84,
+      "std": 1.1,
+      "lower_bound": -1.0,
+      "upper_bound": 7.0,
+      "lower_whisker": 1.0,
+      "upper_whisker": 4.0,
+      "outlier_count": 0,
+      "outlier_percentage": 0.0
+    },
+    "age": {
+      "feature": "age",
+      "min": 19.0,
+      "q1": 27.0,
+      "median": 33.0,
+      "q3": 41.0,
+      "max": 68.0,
+      "iqr": 14.0,
+      "mean": 35.11,
+      "std": 10.97,
+      "lower_bound": 6.0,
+      "upper_bound": 62.0,
+      "lower_whisker": 19.0,
+      "upper_whisker": 62.0,
+      "outlier_count": 25,
+      "outlier_percentage": 2.85
+    },
+    "existing_credits": {
+      "feature": "existing_credits",
+      "min": 1.0,
+      "q1": 1.0,
+      "median": 1.0,
+      "q3": 2.0,
+      "max": 4.0,
+      "iqr": 1.0,
+      "mean": 1.4,
+      "std": 0.57,
+      "lower_bound": -0.5,
+      "upper_bound": 3.5,
+      "lower_whisker": 1.0,
+      "upper_whisker": 3.0,
+      "outlier_count": 5,
+      "outlier_percentage": 0.57
+    },
+    "num_dependents": {
+      "feature": "num_dependents",
+      "min": 1.0,
+      "q1": 1.0,
+      "median": 1.0,
+      "q3": 1.0,
+      "max": 2.0,
+      "iqr": 0.0,
+      "mean": 1.15,
+      "std": 0.36,
+      "lower_bound": 1.0,
+      "upper_bound": 1.0,
+      "lower_whisker": 1.0,
+      "upper_whisker": 1.0,
+      "outlier_count": 132,
+      "outlier_percentage": 15.03
+    }
+  },
+  "outlier_report": {
+    "duration": {
+      "outlier_count": 37,
+      "outlier_percentage": 4.04,
+      "bounds": [
+        -6.0,
+        42.0
+      ],
+      "extreme_count": 0
+    },
+    "credit_amount": {
+      "outlier_count": 37,
+      "outlier_percentage": 4.04,
+      "bounds": [
+        -1983.75,
+        6826.25
+      ],
+      "extreme_count": 0
+    },
+    "installment_commitment": {
+      "outlier_count": 0,
+      "outlier_percentage": 0.0,
+      "bounds": [
+        -1.0,
+        7.0
+      ],
+      "extreme_count": 0
+    },
+    "residence_since": {
+      "outlier_count": 0,
+      "outlier_percentage": 0.0,
+      "bounds": [
+        -1.0,
+        7.0
+      ],
+      "extreme_count": 0
+    },
+    "age": {
+      "outlier_count": 27,
+      "outlier_percentage": 2.95,
+      "bounds": [
+        6.0,
+        62.0
+      ],
+      "extreme_count": 0
+    },
+    "existing_credits": {
+      "outlier_count": 5,
+      "outlier_percentage": 0.55,
+      "bounds": [
+        -0.5,
+        3.5
+      ],
+      "extreme_count": 0
+    },
+    "num_dependents": {
+      "outlier_count": 142,
+      "outlier_percentage": 15.52,
+      "bounds": [
+        1.0,
+        1.0
+      ],
+      "extreme_count": 142
+    }
+  },
+  "categorical_distributions": {
+    "checking_status": {
+      "no checking": {
+        "count": 351,
+        "percentage": 40.0,
+        "bad_count": 36,
+        "default_rate": 10.3
+      },
+      "<0": {
+        "count": 242,
+        "percentage": 27.6,
+        "bad_count": 114,
+        "default_rate": 47.1
+      },
+      "0<=X<200": {
+        "count": 223,
+        "percentage": 25.4,
+        "bad_count": 78,
+        "default_rate": 35.0
+      },
+      ">=200": {
+        "count": 62,
+        "percentage": 7.1,
+        "bad_count": 14,
+        "default_rate": 22.6
+      }
+    },
+    "credit_history": {
+      "existing paid": {
+        "count": 475,
+        "percentage": 54.1,
+        "bad_count": 138,
+        "default_rate": 29.1
+      },
+      "critical/other existing credit": {
+        "count": 267,
+        "percentage": 30.4,
+        "bad_count": 41,
+        "default_rate": 15.4
+      },
+      "delayed previously": {
+        "count": 66,
+        "percentage": 7.5,
+        "bad_count": 22,
+        "default_rate": 33.3
+      },
+      "all paid": {
+        "count": 40,
+        "percentage": 4.6,
+        "bad_count": 22,
+        "default_rate": 55.0
+      },
+      "no credits/all paid": {
+        "count": 30,
+        "percentage": 3.4,
+        "bad_count": 19,
+        "default_rate": 63.3
+      }
+    },
+    "purpose": {
+      "radio/tv": {
+        "count": 267,
+        "percentage": 30.4,
+        "bad_count": 58,
+        "default_rate": 21.7
+      },
+      "new car": {
+        "count": 205,
+        "percentage": 23.3,
+        "bad_count": 75,
+        "default_rate": 36.6
+      },
+      "furniture/equipment": {
+        "count": 168,
+        "percentage": 19.1,
+        "bad_count": 50,
+        "default_rate": 29.8
+      },
+      "business": {
+        "count": 78,
+        "percentage": 8.9,
+        "bad_count": 23,
+        "default_rate": 29.5
+      },
+      "used car": {
+        "count": 70,
+        "percentage": 8.0,
+        "bad_count": 5,
+        "default_rate": 7.1
+      },
+      "education": {
+        "count": 42,
+        "percentage": 4.8,
+        "bad_count": 18,
+        "default_rate": 42.9
+      },
+      "repairs": {
+        "count": 21,
+        "percentage": 2.4,
+        "bad_count": 7,
+        "default_rate": 33.3
+      },
+      "domestic appliance": {
+        "count": 12,
+        "percentage": 1.4,
+        "bad_count": 4,
+        "default_rate": 33.3
+      },
+      "retraining": {
+        "count": 9,
+        "percentage": 1.0,
+        "bad_count": 1,
+        "default_rate": 11.1
+      },
+      "other": {
+        "count": 6,
+        "percentage": 0.7,
+        "bad_count": 1,
+        "default_rate": 16.7
+      }
+    },
+    "savings_status": {
+      "<100": {
+        "count": 539,
+        "percentage": 61.4,
+        "bad_count": 177,
+        "default_rate": 32.8
+      },
+      "no known savings": {
+        "count": 146,
+        "percentage": 16.6,
+        "bad_count": 24,
+        "default_rate": 16.4
+      },
+      "100<=X<500": {
+        "count": 89,
+        "percentage": 10.1,
+        "bad_count": 26,
+        "default_rate": 29.2
+      },
+      "500<=X<1000": {
+        "count": 59,
+        "percentage": 6.7,
+        "bad_count": 10,
+        "default_rate": 16.9
+      },
+      ">=1000": {
+        "count": 45,
+        "percentage": 5.1,
+        "bad_count": 5,
+        "default_rate": 11.1
+      }
+    },
+    "employment": {
+      "1<=X<4": {
+        "count": 303,
+        "percentage": 34.5,
+        "bad_count": 87,
+        "default_rate": 28.7
+      },
+      ">=7": {
+        "count": 226,
+        "percentage": 25.7,
+        "bad_count": 48,
+        "default_rate": 21.2
+      },
+      "<1": {
+        "count": 155,
+        "percentage": 17.7,
+        "bad_count": 59,
+        "default_rate": 38.1
+      },
+      "4<=X<7": {
+        "count": 146,
+        "percentage": 16.6,
+        "bad_count": 30,
+        "default_rate": 20.5
+      },
+      "unemployed": {
+        "count": 48,
+        "percentage": 5.5,
+        "bad_count": 18,
+        "default_rate": 37.5
+      }
+    },
+    "personal_status": {
+      "male single": {
+        "count": 467,
+        "percentage": 53.2,
+        "bad_count": 112,
+        "default_rate": 24.0
+      },
+      "female div/dep/mar": {
+        "count": 280,
+        "percentage": 31.9,
+        "bad_count": 92,
+        "default_rate": 32.9
+      },
+      "male mar/wid": {
+        "count": 88,
+        "percentage": 10.0,
+        "bad_count": 22,
+        "default_rate": 25.0
+      },
+      "male div/sep": {
+        "count": 43,
+        "percentage": 4.9,
+        "bad_count": 16,
+        "default_rate": 37.2
+      }
+    },
+    "other_parties": {
+      "none": {
+        "count": 796,
+        "percentage": 90.7,
+        "bad_count": 221,
+        "default_rate": 27.8
+      },
+      "guarantor": {
+        "count": 48,
+        "percentage": 5.5,
+        "bad_count": 8,
+        "default_rate": 16.7
+      },
+      "co applicant": {
+        "count": 34,
+        "percentage": 3.9,
+        "bad_count": 13,
+        "default_rate": 38.2
+      }
+    },
+    "property_magnitude": {
+      "car": {
+        "count": 289,
+        "percentage": 32.9,
+        "bad_count": 83,
+        "default_rate": 28.7
+      },
+      "real estate": {
+        "count": 271,
+        "percentage": 30.9,
+        "bad_count": 57,
+        "default_rate": 21.0
+      },
+      "life insurance": {
+        "count": 205,
+        "percentage": 23.3,
+        "bad_count": 60,
+        "default_rate": 29.3
+      },
+      "no known property": {
+        "count": 113,
+        "percentage": 12.9,
+        "bad_count": 42,
+        "default_rate": 37.2
+      }
+    },
+    "other_payment_plans": {
+      "none": {
+        "count": 721,
+        "percentage": 82.1,
+        "bad_count": 181,
+        "default_rate": 25.1
+      },
+      "bank": {
+        "count": 117,
+        "percentage": 13.3,
+        "bad_count": 45,
+        "default_rate": 38.5
+      },
+      "stores": {
+        "count": 40,
+        "percentage": 4.6,
+        "bad_count": 16,
+        "default_rate": 40.0
+      }
+    },
+    "housing": {
+      "own": {
+        "count": 643,
+        "percentage": 73.2,
+        "bad_count": 155,
+        "default_rate": 24.1
+      },
+      "rent": {
+        "count": 159,
+        "percentage": 18.1,
+        "bad_count": 60,
+        "default_rate": 37.7
+      },
+      "for free": {
+        "count": 76,
+        "percentage": 8.7,
+        "bad_count": 27,
+        "default_rate": 35.5
+      }
+    },
+    "job": {
+      "skilled": {
+        "count": 573,
+        "percentage": 65.3,
+        "bad_count": 156,
+        "default_rate": 27.2
+      },
+      "unskilled resident": {
+        "count": 190,
+        "percentage": 21.6,
+        "bad_count": 54,
+        "default_rate": 28.4
+      },
+      "high qualif/self emp/mgmt": {
+        "count": 96,
+        "percentage": 10.9,
+        "bad_count": 26,
+        "default_rate": 27.1
+      },
+      "unemp/unskilled non res": {
+        "count": 19,
+        "percentage": 2.2,
+        "bad_count": 6,
+        "default_rate": 31.6
+      }
+    },
+    "own_telephone": {
+      "none": {
+        "count": 557,
+        "percentage": 63.4,
+        "bad_count": 172,
+        "default_rate": 30.9
+      },
+      "yes": {
+        "count": 321,
+        "percentage": 36.6,
+        "bad_count": 70,
+        "default_rate": 21.8
+      }
+    },
+    "foreign_worker": {
+      "yes": {
+        "count": 845,
+        "percentage": 96.2,
+        "bad_count": 240,
+        "default_rate": 28.4
+      },
+      "no": {
+        "count": 33,
+        "percentage": 3.8,
+        "bad_count": 2,
+        "default_rate": 6.1
+      }
+    }
+  },
+  "numerical_columns": [
+    "duration",
+    "credit_amount",
+    "installment_commitment",
+    "residence_since",
+    "age",
+    "existing_credits",
+    "num_dependents"
+  ],
+  "column_types": {
+    "checking_status": "str",
+    "duration": "int64",
+    "credit_history": "str",
+    "purpose": "str",
+    "credit_amount": "int64",
+    "savings_status": "str",
+    "employment": "str",
+    "installment_commitment": "int64",
+    "personal_status": "str",
+    "other_parties": "str",
+    "residence_since": "int64",
+    "property_magnitude": "str",
+    "age": "int64",
+    "other_payment_plans": "str",
+    "housing": "str",
+    "existing_credits": "int64",
+    "job": "str",
+    "num_dependents": "int64",
+    "own_telephone": "str",
+    "foreign_worker": "str",
+    "class": "str"
+  }
+}

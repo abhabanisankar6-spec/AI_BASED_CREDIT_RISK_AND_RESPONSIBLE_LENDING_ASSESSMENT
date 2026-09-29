@@ -1,0 +1,366 @@
+{
+  "metrics": {
+    "xgboost": {
+      "accuracy": 0.826,
+      "roc_auc": 0.8352,
+      "precision": 0.7034,
+      "recall": 0.6148,
+      "f1": 0.6561,
+      "brier_score": 0.1293,
+      "confusion_matrix": [
+        [
+          990,
+          105
+        ],
+        [
+          156,
+          249
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.8273,
+      "roc_auc": 0.8434,
+      "precision": 0.7296,
+      "recall": 0.5728,
+      "f1": 0.6418,
+      "brier_score": 0.1265,
+      "confusion_matrix": [
+        [
+          1009,
+          86
+        ],
+        [
+          173,
+          232
+        ]
+      ]
+    }
+  },
+  "global_shap_importance": [
+    {
+      "raw_feature": "dti_ratio",
+      "display_name": "Debt-to-Income (DTI) Leverage Ratio",
+      "importance": 0.6163696050643921
+    },
+    {
+      "raw_feature": "cibil_score",
+      "display_name": "CIBIL / Credit Bureau Score",
+      "importance": 0.43730220198631287
+    },
+    {
+      "raw_feature": "cibil_risk_index",
+      "display_name": "CIBIL Credit Risk Index",
+      "importance": 0.29524967074394226
+    },
+    {
+      "raw_feature": "net_surplus_income",
+      "display_name": "Net Uncommitted Monthly Cash Surplus (\u20b9)",
+      "importance": 0.17607977986335754
+    },
+    {
+      "raw_feature": "compound_risk_index",
+      "display_name": "Composite Liquidity & Credit Reserve Score",
+      "importance": 0.07586858421564102
+    },
+    {
+      "raw_feature": "credit_history_delayed_previously",
+      "display_name": "Credit Repayment Track Record: Prior Repayment Delays / 30+ DPD History",
+      "importance": 0.06306751817464828
+    },
+    {
+      "raw_feature": "liquidity_stress",
+      "display_name": "Cash Flow Liquidity Stress Indicator",
+      "importance": 0.05621672421693802
+    },
+    {
+      "raw_feature": "credit_to_income_ratio",
+      "display_name": "Loan-to-Annualized Income Multiplier",
+      "importance": 0.05262285843491554
+    },
+    {
+      "raw_feature": "solvency_index",
+      "display_name": "Employment & Housing Stability Index",
+      "importance": 0.051100585609674454
+    },
+    {
+      "raw_feature": "monthly_credit_burden",
+      "display_name": "Projected Monthly EMI Obligation (\u20b9)",
+      "importance": 0.0471336655318737
+    },
+    {
+      "raw_feature": "existing_debts",
+      "display_name": "Active Monthly Debt Obligations (\u20b9)",
+      "importance": 0.04384933039546013
+    },
+    {
+      "raw_feature": "age",
+      "display_name": "Applicant Age",
+      "importance": 0.03474855050444603
+    },
+    {
+      "raw_feature": "monthly_income",
+      "display_name": "Monthly Net Income (\u20b9)",
+      "importance": 0.03428390622138977
+    },
+    {
+      "raw_feature": "monthly_expenses",
+      "display_name": "Monthly Living Expenses (\u20b9)",
+      "importance": 0.03416337072849274
+    },
+    {
+      "raw_feature": "requested_amount",
+      "display_name": "Requested Loan Principal (\u20b9)",
+      "importance": 0.030500775203108788
+    }
+  ],
+  "fairness": {
+    "age": {
+      "group_a": {
+        "name": "Under 25",
+        "sample_size": 152,
+        "selection_rate": 0.7632,
+        "tpr": 0.9151
+      },
+      "group_b": {
+        "name": "25 and Older",
+        "sample_size": 1348,
+        "selection_rate": 0.7641,
+        "tpr": 0.9029
+      },
+      "demographic_parity_difference": 0.0009,
+      "equal_opportunity_difference": 0.0122,
+      "disparate_impact_ratio": 0.9988,
+      "status": "PASS"
+    },
+    "gender": {
+      "group_a": {
+        "name": "Female",
+        "sample_size": 750,
+        "selection_rate": 0.7547,
+        "tpr": 0.9004
+      },
+      "group_b": {
+        "name": "Male",
+        "sample_size": 750,
+        "selection_rate": 0.7733,
+        "tpr": 0.9078
+      },
+      "demographic_parity_difference": 0.0187,
+      "equal_opportunity_difference": 0.0074,
+      "disparate_impact_ratio": 0.9759,
+      "status": "PASS"
+    },
+    "employment": {
+      "group_a": {
+        "name": "Salaried Permanent",
+        "sample_size": 1020,
+        "selection_rate": 0.7843,
+        "tpr": 0.9111
+      },
+      "group_b": {
+        "name": "Self-Employed / Other",
+        "sample_size": 480,
+        "selection_rate": 0.7208,
+        "tpr": 0.8879
+      },
+      "demographic_parity_difference": 0.0635,
+      "equal_opportunity_difference": 0.0232,
+      "disparate_impact_ratio": 0.9191,
+      "status": "PASS"
+    },
+    "housing": {
+      "group_a": {
+        "name": "Home Owner",
+        "sample_size": 886,
+        "selection_rate": 0.7596,
+        "tpr": 0.8975
+      },
+      "group_b": {
+        "name": "Rented / Other",
+        "sample_size": 614,
+        "selection_rate": 0.7704,
+        "tpr": 0.9135
+      },
+      "demographic_parity_difference": 0.0108,
+      "equal_opportunity_difference": 0.016,
+      "disparate_impact_ratio": 0.986,
+      "status": "PASS"
+    }
+  },
+  "calibration": {
+    "brier_score": 0.1293,
+    "reliability_curve": [
+      {
+        "bin": 1,
+        "mean_predicted_prob": 0.06920855413018553,
+        "observed_default_rate": 0.08024691358024691
+      },
+      {
+        "bin": 2,
+        "mean_predicted_prob": 0.1778592403445925,
+        "observed_default_rate": 0.15773809523809523
+      },
+      {
+        "bin": 3,
+        "mean_predicted_prob": 0.30663806812039446,
+        "observed_default_rate": 0.29464285714285715
+      },
+      {
+        "bin": 4,
+        "mean_predicted_prob": 0.43230621923099866,
+        "observed_default_rate": 0.4155844155844156
+      },
+      {
+        "bin": 5,
+        "mean_predicted_prob": 0.5589258270477181,
+        "observed_default_rate": 0.5373134328358209
+      },
+      {
+        "bin": 6,
+        "mean_predicted_prob": 0.6956611171711323,
+        "observed_default_rate": 0.686046511627907
+      },
+      {
+        "bin": 7,
+        "mean_predicted_prob": 0.8042771750026279,
+        "observed_default_rate": 0.7314814814814815
+      },
+      {
+        "bin": 8,
+        "mean_predicted_prob": 0.9402964666034236,
+        "observed_default_rate": 0.9242424242424242
+      }
+    ]
+  },
+  "feature_stability": [
+    {
+      "raw_feature": "cibil_risk_index",
+      "feature_name": "CIBIL Credit Risk Index",
+      "mean_importance": 0.204,
+      "std_importance": 0.2409,
+      "stability_ratio": 1.181,
+      "stability_status": "Variable"
+    },
+    {
+      "raw_feature": "liquidity_stress",
+      "feature_name": "Cash Flow Liquidity Stress Indicator",
+      "mean_importance": 0.1306,
+      "std_importance": 0.1481,
+      "stability_ratio": 1.134,
+      "stability_status": "Variable"
+    },
+    {
+      "raw_feature": "cibil_score",
+      "feature_name": "CIBIL / Credit Bureau Score",
+      "mean_importance": 0.1105,
+      "std_importance": 0.1063,
+      "stability_ratio": 0.962,
+      "stability_status": "Variable"
+    },
+    {
+      "raw_feature": "net_surplus_income",
+      "feature_name": "Net Uncommitted Monthly Cash Surplus (\u20b9)",
+      "mean_importance": 0.0615,
+      "std_importance": 0.0108,
+      "stability_ratio": 0.175,
+      "stability_status": "Stable"
+    },
+    {
+      "raw_feature": "dti_ratio",
+      "feature_name": "Debt-to-Income (DTI) Leverage Ratio",
+      "mean_importance": 0.052,
+      "std_importance": 0.0181,
+      "stability_ratio": 0.349,
+      "stability_status": "Moderate"
+    },
+    {
+      "raw_feature": "checking_status_no_checking",
+      "feature_name": "Primary Checking Account Liquidity: No Checking",
+      "mean_importance": 0.0263,
+      "std_importance": 0.012,
+      "stability_ratio": 0.457,
+      "stability_status": "Variable"
+    },
+    {
+      "raw_feature": "compound_risk_index",
+      "feature_name": "Composite Liquidity & Credit Reserve Score",
+      "mean_importance": 0.0244,
+      "std_importance": 0.0096,
+      "stability_ratio": 0.393,
+      "stability_status": "Moderate"
+    },
+    {
+      "raw_feature": "existing_debts",
+      "feature_name": "Active Monthly Debt Obligations (\u20b9)",
+      "mean_importance": 0.0239,
+      "std_importance": 0.0065,
+      "stability_ratio": 0.274,
+      "stability_status": "Moderate"
+    },
+    {
+      "raw_feature": "solvency_index",
+      "feature_name": "Employment & Housing Stability Index",
+      "mean_importance": 0.0216,
+      "std_importance": 0.0066,
+      "stability_ratio": 0.307,
+      "stability_status": "Moderate"
+    },
+    {
+      "raw_feature": "requested_amount",
+      "feature_name": "Requested Loan Principal (\u20b9)",
+      "mean_importance": 0.0211,
+      "std_importance": 0.0097,
+      "stability_ratio": 0.459,
+      "stability_status": "Variable"
+    },
+    {
+      "raw_feature": "monthly_credit_burden",
+      "feature_name": "Projected Monthly EMI Obligation (\u20b9)",
+      "mean_importance": 0.0197,
+      "std_importance": 0.0049,
+      "stability_ratio": 0.248,
+      "stability_status": "Stable"
+    },
+    {
+      "raw_feature": "credit_history_delayed_previously",
+      "feature_name": "Credit Repayment Track Record: Prior Repayment Delays / 30+ DPD History",
+      "mean_importance": 0.0193,
+      "std_importance": 0.0095,
+      "stability_ratio": 0.491,
+      "stability_status": "Variable"
+    },
+    {
+      "raw_feature": "loan_duration",
+      "feature_name": "Loan Duration (Months)",
+      "mean_importance": 0.0176,
+      "std_importance": 0.0042,
+      "stability_ratio": 0.24,
+      "stability_status": "Stable"
+    },
+    {
+      "raw_feature": "monthly_income",
+      "feature_name": "Monthly Net Income (\u20b9)",
+      "mean_importance": 0.0169,
+      "std_importance": 0.0049,
+      "stability_ratio": 0.287,
+      "stability_status": "Moderate"
+    },
+    {
+      "raw_feature": "savings_status_500_lte_X_lt_1000",
+      "feature_name": "Liquid Savings & Deposit Reserves: 500 Lte X Lt 1000",
+      "mean_importance": 0.0168,
+      "std_importance": 0.0068,
+      "stability_ratio": 0.406,
+      "stability_status": "Moderate"
+    }
+  ],
+  "dataset_info": {
+    "total_records": 10000,
+    "total_features": 49,
+    "train_records": 8500,
+    "test_records": 1500,
+    "overall_default_rate": 0.2701,
+    "average_cibil_score": 724.7709
+  }
+}
