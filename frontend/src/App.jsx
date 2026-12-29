@@ -9,7 +9,7 @@ import AssessmentWorkflow from "./pages/AssessmentWorkflow";
 import AssessmentsHistoryPage from "./pages/AssessmentsHistoryPage";
 import ModelInsightsPage from "./pages/ModelInsightsPage";
 import SettingsPage from "./pages/SettingsPage";
-
+import ProfilePage from "./pages/ProfilePage";
 
 function MainApp() {
   const { isAuthenticated } = useAuth();
